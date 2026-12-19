@@ -1,8 +1,5 @@
-
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Streamlit
-- Joblib
-- Machine Learning
+streamlit
+pandas
+numpy
+scikit-learn
+joblib

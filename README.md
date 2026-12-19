@@ -10,7 +10,7 @@ The project uses Machine Learning to analyze customer details and generate loan 
 
 ## 🚀 Live Demo
 
-🔗 **Try LoanWise Live:** [Add Your Streamlit Live Link Here]
+🔗 **Try LoanWise Live:** [## 🌐 Live Demo(https://loan-approval-ai-model-ajay.streamlit.app/)]
 
 ---
 
